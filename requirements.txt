@@ -14,7 +14,7 @@ h11==0.16.0
 httpcore==1.0.9
 httpx==0.29.0
 idna==3.22
-openai==3.74.1
+openai==3.76.1
 parameterized==0.9.0
 pillow==13.0.0
 psycopg2==2.9.13
